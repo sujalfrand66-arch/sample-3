@@ -1,0 +1,1318 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jain Associates | Elite Advocate, Tax Consultant & Business Advisory Chambers</title>
+  <meta name="description"
+    content="Established in 1999, Jain Associates is a prestigious Advocate, Tax Consultancy, and Corporate Advisory firm delivering elite direct and indirect tax counsel, audits, and business planning.">
+  <meta name="keywords"
+    content="Advocate, Tax Consultant, GST Consultant, Business Advisory, Corporate Compliance, Income Tax, Statutory Audit, Jaipur Chartered Accountant">
+
+  <!-- Google Fonts: Cormorant Garamond & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Inter:wght@200;300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Styling -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- GSAP for Elite Animations -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+
+<body>
+
+  <!-- ==================== LUXURY LOADER ==================== -->
+  <div id="loader" class="loader">
+    <div class="loader__content">
+      <svg class="loader__crest" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="50" cy="50" r="45" stroke="var(--gold)" stroke-width="1" stroke-dasharray="2 2" />
+        <path d="M35 30H65V35H53V70H47V35H35V30Z" fill="var(--gold)" />
+        <path d="M42 45H58" stroke="var(--gold)" stroke-width="1.5" />
+      </svg>
+      <span class="loader__title">JAIN ASSOCIATES</span>
+      <span class="loader__subtitle">ESTD 1999 • PRIVATE ADVISORY</span>
+      <div class="loader__line-container">
+        <div class="loader__line"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== STICKY NAV SYSTEM ==================== -->
+  <header class="header" id="main-header">
+    <!-- Row 1: Utility Navigation -->
+    <div class="header__utility">
+      <div class="container utility__container">
+        <span class="utility__tag font-serif">ESTD. 1999 • ADVOCATES &amp; ADVISORS</span>
+        <div class="utility__links">
+          <a href="#knowledge-centre" class="utility__link">Knowledge Centre</a>
+          <span class="utility__sep">|</span>
+          <a href="#insights" class="utility__link">Insights</a>
+          <span class="utility__sep">|</span>
+          <a href="#case-studies" class="utility__link">Case Studies</a>
+          <span class="utility__sep">|</span>
+          <a href="#gallery" class="utility__link">Gallery</a>
+          <span class="utility__sep">|</span>
+          <a href="tel:+911412345678" class="utility__phone">+91 141 234 5678</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Row 2: Primary Navigation -->
+    <div class="header__primary">
+      <div class="container primary__container">
+        <a href="#" class="header__logo" aria-label="Jain Associates Home">
+          <span class="logo__text">JAIN ASSOCIATES</span>
+          <span class="logo__sub">ADVOCATES &amp; ADVISORS</span>
+        </a>
+
+        <!-- Main Desktop Navigation -->
+        <nav class="nav" id="desktop-nav" aria-label="Primary site navigation">
+          <ul class="nav__list">
+            <li class="nav__item"><a href="#" class="nav__link active">Home</a></li>
+            <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
+
+            <!-- SERVICES MEGA MENU TRIGGER -->
+            <li class="nav__item nav__item--has-mega">
+              <a href="#services" class="nav__link">
+                Services
+                <svg class="nav__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                </svg>
+              </a>
+              <!-- MEGA MENU -->
+              <div class="mega-menu">
+                <div class="container mega-menu__container">
+                  <div class="mega-menu__col">
+                    <span class="mega-menu__title">Direct Taxation</span>
+                    <ul class="mega-menu__links-list">
+                      <li><a href="#services" class="mega-menu__item-link" data-tab="income-tax">Income Tax Counsel</a>
+                      </li>
+                      <li><a href="#services" class="mega-menu__item-link" data-tab="itr-filing">ITR Filing &amp;
+                          Audits</a></li>
+                      <li><a href="#services" class="mega-menu__item-link" data-tab="tax-planning">Strategic Tax
+                          Planning</a></li>
+                      <li><a href="#services" class="mega-menu__item-link" data-tab="audit-support">Tax &amp; Statutory
+                          Auditing</a></li>
+                    </ul>
+                  </div>
+                  <div class="mega-menu__col">
+                    <span class="mega-menu__title">Indirect Taxation</span>
+                    <ul class="mega-menu__links-list">
+                      <li><a href="#services" class="mega-menu__item-link" data-tab="gst">GST Law Counsel</a></li>
+                      <li><a href="#services" class="mega-menu__item-link" data-tab="gst-reg">GST Registration</a></li>
+                      <li><a href="#services" class="mega-menu__item-link" data-tab="gst-return">GST Return Filings</a>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="mega-menu__col">
+                    <span class="mega-menu__title">Corporate Compliance</span>
+                    <ul class="mega-menu__links-list">
+                      <li><a href="#services" class="mega-menu__item-link" data-tab="roc">ROC Secretarial Compliance</a>
+                      </li>
+                      <li><a href="#services" class="mega-menu__item-link" data-tab="company-reg">Company
+                          Incorporation</a></li>
+                      <li><a href="#services" class="mega-menu__item-link" data-tab="msme">MSME &amp; Udyam Filings</a>
+                      </li>
+                      <li><a href="#services" class="mega-menu__item-link" data-tab="trademark">Trademarks &amp; Brand
+                          IP</a></li>
+                    </ul>
+                  </div>
+                  <div class="mega-menu__col">
+                    <span class="mega-menu__title">Advisory &amp; Bidding</span>
+                    <ul class="mega-menu__links-list">
+                      <li><a href="#services" class="mega-menu__item-link" data-tab="advisory">Business Structure
+                          Advisory</a></li>
+                      <li><a href="#services" class="mega-menu__item-link" data-tab="accounting">Corporate
+                          Bookkeeping</a></li>
+                      <li><a href="#services" class="mega-menu__item-link" data-tab="tendering">E-Tendering Support</a>
+                      </li>
+                      <li><a href="#services" class="mega-menu__item-link" data-tab="dsc">Digital Signatures (DSC)</a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="nav__item"><a href="#sectors" class="nav__link">Industries</a></li>
+            <li class="nav__item"><a href="#advisory" class="nav__link">Solutions</a></li>
+
+            <!-- RESOURCES MEGA MENU TRIGGER -->
+            <li class="nav__item nav__item--has-mega">
+              <a href="#insights" class="nav__link">
+                Resources
+                <svg class="nav__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                </svg>
+              </a>
+              <!-- MEGA MENU -->
+              <div class="mega-menu">
+                <div class="container mega-menu__container mega-menu__container--narrow">
+                  <div class="mega-menu__col">
+                    <span class="mega-menu__title">Fiduciary Insights</span>
+                    <ul class="mega-menu__links-list">
+                      <li><a href="#insights" class="mega-menu__item-link">Boardroom Briefings</a></li>
+                      <li><a href="#case-studies" class="mega-menu__item-link">Case Studies &amp; Filings</a></li>
+                      <li><a href="#tax-updates" class="mega-menu__item-link">Latest Tax Updates</a></li>
+                    </ul>
+                  </div>
+                  <div class="mega-menu__col">
+                    <span class="mega-menu__title">Knowledge Bank</span>
+                    <ul class="mega-menu__links-list">
+                      <li><a href="#knowledge-centre" class="mega-menu__item-link">Regulatory Compliance FAQs</a></li>
+                      <li><a href="#gallery" class="mega-menu__item-link">Chambers Gallery</a></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="nav__item"><a href="#testimonials" class="nav__link">Testimonials</a></li>
+            <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="header__actions">
+          <a href="#contact" class="btn btn--outline header__btn">Book Consultation</a>
+          <button class="mobile-nav-toggle" id="mobile-toggle" aria-label="Toggle navigation Menu">
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== MOBILE DRAWER ==================== -->
+  <div class="mobile-nav" id="mobile-nav">
+    <div class="mobile-nav__header">
+      <span class="logo__text text-gold">JAIN ASSOCIATES</span>
+      <button class="mobile-nav-close" id="mobile-close" aria-label="Close menu">&times;</button>
+    </div>
+    <ul class="mobile-nav__list">
+      <li><a href="#" class="mobile-nav__link active">Home</a></li>
+      <li><a href="#about" class="mobile-nav__link">About</a></li>
+      <li><a href="#services" class="mobile-nav__link">Services</a></li>
+      <li><a href="#sectors" class="mobile-nav__link">Sectors</a></li>
+      <li><a href="#advisory" class="mobile-nav__link">Solutions</a></li>
+      <li><a href="#insights" class="mobile-nav__link">Insights</a></li>
+      <li><a href="#case-studies" class="mobile-nav__link">Case Studies</a></li>
+      <li><a href="#testimonials" class="mobile-nav__link">Testimonials</a></li>
+      <li><a href="#gallery" class="mobile-nav__link">Gallery</a></li>
+      <li><a href="#contact" class="mobile-nav__link">Contact</a></li>
+    </ul>
+    <div class="mobile-nav__footer">
+      <a href="#contact" class="btn btn--primary btn--full">Book Consultation</a>
+      <a href="tel:+911412345678" class="mobile-nav__phone">Call: +91 141 234 5678</a>
+    </div>
+  </div>
+
+  <main id="main-content">
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero" aria-label="Jain Associates Hero">
+      <!-- Fine textured canvas overlay -->
+      <div class="hero__canvas-overlay"></div>
+
+      <div class="container hero__container">
+        <div class="hero__grid">
+
+          <div class="hero__content">
+            <div class="hero__badge-container animate-fade-in">
+              <span class="hero__badge">ESTD. 1999</span>
+              <span class="hero__badge hero__badge--gold">PRIVATE CORPORATE ADVISORY</span>
+            </div>
+
+            <!-- GSAP text reveal targeting -->
+            <h1 class="hero__title font-serif js-reveal-title">
+              Fiduciary Trust.<br>
+              Strategic Counsel.<br>
+              <span class="hero__title-accent">Preserving Legacy.</span>
+            </h1>
+
+            <p class="hero__lead animate-fade-in">
+              We deliver elite Advocate counseling, Direct and Indirect Taxation strategy, and Corporate Governance
+              audit services to India's leading industrial families, real estate houses, and high-scale enterprises.
+            </p>
+
+            <div class="hero__actions animate-fade-in">
+              <a href="#contact" class="btn btn--primary">Initiate Briefing</a>
+              <a href="#services" class="btn btn--outline">Practice Domains</a>
+            </div>
+
+            <!-- Trust Metrics row -->
+            <div class="hero__trust animate-fade-in">
+              <div class="trust-badge">
+                <span class="trust-badge__num" data-count="27">0</span><span class="trust-badge__suffix">+</span>
+                <span class="trust-badge__label">Years of Excellence</span>
+              </div>
+              <div class="trust-badge">
+                <span class="trust-badge__num" data-count="5">0</span><span class="trust-badge__suffix">k+</span>
+                <span class="trust-badge__label">Enterprise Clients</span>
+              </div>
+              <div class="trust-badge">
+                <span class="trust-badge__stars">★★★★★</span>
+                <span class="trust-badge__label">4.9 Google Rating</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Layered Hero Composition Panel -->
+          <div class="hero__image-panel">
+            <div class="hero__composition js-mouse-parallax">
+              <!-- Decorative background shapes & patterns -->
+              <div class="hero__comp-shape hero__comp-shape--circle"></div>
+              <div class="hero__comp-shape hero__comp-shape--line-pattern">
+                <svg viewBox="0 0 100 100" fill="none" stroke="var(--gold-dark)" stroke-width="0.3"
+                  stroke-dasharray="1 2">
+                  <circle cx="50" cy="50" r="44" />
+                  <circle cx="50" cy="50" r="34" />
+                  <line x1="6" y1="50" x2="94" y2="50" />
+                  <line x1="50" y1="6" x2="50" y2="94" />
+                </svg>
+              </div>
+
+              <!-- Main Founder Portrait PNG -->
+              <img src="images/image.png" alt="Nishant Jain" class="hero__comp-portrait">
+
+              <!-- Floating Trust Badge -->
+              <div class="hero__comp-badge animate-float">
+                <svg class="badge-crest" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M35 30H65V35H53V70H47V35H35V30Z" fill="var(--gold)" />
+                  <circle cx="50" cy="50" r="42" stroke="var(--gold)" stroke-width="0.75" stroke-dasharray="2 2" />
+                </svg>
+                <span class="badge-text font-serif">ESTD 1999</span>
+              </div>
+
+              <!-- Small Achievement Card -->
+              <div class="hero__comp-card js-reveal-card">
+                <span class="comp-card__title font-serif">Nishant Jain</span>
+                <span class="comp-card__sub font-sans">Advocate (LLB)</span>
+                <div class="comp-card__line"></div>
+                <span class="comp-card__desc font-serif">27+ Years of Litigation &amp; Auditing</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="hero__scroll">
+          <span class="scroll-text">Scroll Down</span>
+          <span class="scroll-line"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FLOATING QUICK CONSULTATION WIDGET ==================== -->
+    <div class="floating-widget" id="floating-consult-widget">
+      <button class="floating-widget__btn" id="widget-toggle" aria-label="Toggle consultation form">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" stroke-linecap="round"
+            stroke-linejoin="round" />
+        </svg>
+        <span>Direct Counsel Request</span>
+      </button>
+      <div class="floating-widget__form-wrapper">
+        <h4 class="floating-widget__title font-serif">Initiate Secure Counsel</h4>
+        <form id="widget-form" class="widget-form">
+          <input type="text" placeholder="Representative Name" required id="w-name">
+          <input type="tel" placeholder="Contact Number" required id="w-phone">
+          <select id="w-service">
+            <option value="Direct Taxation">Direct Taxation Strategy</option>
+            <option value="GST &amp; Indirect Tax">GST Indirect Audits</option>
+            <option value="ROC &amp; Corporate Compliance">ROC Secretarial Auditing</option>
+            <option value="Business Advisory">Corporate Structuring</option>
+          </select>
+          <button type="submit" class="btn btn--primary btn--full btn--small">Submit Coordinates</button>
+        </form>
+        <div id="w-feedback" class="widget-feedback text-gold hidden"></div>
+      </div>
+    </div>
+
+    <!-- ==================== SECTION 1: ABOUT US ==================== -->
+    <section class="about" id="about">
+      <div class="container">
+        <div class="about__grid">
+
+          <div class="about__left">
+            <span class="section-eyebrow">THE FIRM PROFILE</span>
+            <h2 class="section-title font-serif">Meticulous Legal Oversight &amp; Tax Stewardship</h2>
+            <p class="about__text">
+              Headquartered in the historical corporate heights of Jaipur, Jain Associates operates as an elite boutique
+              private advisory firm. We specialize in tax litigation, statutory audit representations, and regulatory
+              compliance.
+            </p>
+            <p class="about__text">
+              We bridge the gap between complex legal statutes and commercial progress, structuring business operations
+              to optimize liability profiles while maintaining absolute alignment with government compliance systems.
+            </p>
+            <div class="about__features">
+              <div class="feature-item">
+                <span class="feature-item__num font-serif">I</span>
+                <div class="feature-item__content">
+                  <h4 class="feature-item__title font-serif">Fiduciary Integrity</h4>
+                  <p class="feature-item__desc">Every operational coordinate of our client portfolio is structured with
+                    strict client-attorney confidentiality guidelines.</p>
+                </div>
+              </div>
+              <div class="feature-item">
+                <span class="feature-item__num font-serif">II</span>
+                <div class="feature-item__content">
+                  <h4 class="feature-item__title font-serif">Tribunal Authority</h4>
+                  <p class="feature-item__desc">With extensive trial experience before appellate commissions, our
+                    partners present robust litigation defense structures.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about__right">
+            <div class="about__img-container">
+              <img src="images/chamber.png" alt="Executive corporate chambers of Jain Associates" class="about__img">
+              <div class="about__img-outline"></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 2: FOUNDER'S DISCOURSE ==================== -->
+    <section class="founder bg-beige">
+      <div class="container">
+        <div class="founder__grid">
+
+          <div class="founder__image-col">
+            <div class="founder__frame">
+              <img src="images/founder.png" alt="Nishant Jain, Fellow Chartered Accountant" class="founder__img">
+              <div class="founder__gold-decor"></div>
+              <div class="founder__seal-overlay">
+                <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="50" cy="50" r="42" stroke="var(--gold)" stroke-width="1.2" stroke-dasharray="3 3" />
+                  <text x="50" y="47" fill="var(--gold)" font-family="var(--font-serif)" font-size="7"
+                    text-anchor="middle" letter-spacing="1">JAIN &amp; ASSOCIATES</text>
+                  <text x="50" y="59" fill="var(--gold)" font-family="var(--font-sans)" font-size="4"
+                    text-anchor="middle" letter-spacing="2">ESTD. 1999</text>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <div class="founder__content-col">
+            <span class="section-eyebrow">FOUNDING PARTNER STATEMENT</span>
+            <h2 class="section-title font-serif">"Our directive is the absolute preservation of corporate enterprise
+              value."</h2>
+            <div class="founder__text font-serif">
+              <p>Wealth and corporate structures are built on decades of diligence. True advisory consists of
+                anticipating legislative revisions, mapping risks before audit triggers occur, and maintaining
+                structural clarity.</p>
+              <p>At Jain Associates, we guide corporate governance with precision, protecting your investments from
+                administrative discrepancies and litigation hazards.</p>
+            </div>
+
+            <div class="founder__sign">
+              <div class="founder__sign-info">
+                <span class="founder__name font-serif">Nishant Jain</span>
+                <span class="founder__title">Fellow Chartered Accountant (FCA) &amp; Senior Partner</span>
+              </div>
+              <svg class="founder__sig-svg" viewBox="0 0 150 50" fill="none" xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true">
+                <path d="M10 25C25 15 35 10 50 35C65 50 85 5 100 20C115 35 130 30 140 25" stroke="var(--gold)"
+                  stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 3: SERVICES (MEGA PRACTICE LAYOUT) ==================== -->
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">PRACTICE AREAS &amp; COUNSEL</span>
+          <h2 class="section-title font-serif">Corporate Audits &amp; Litigations</h2>
+          <p class="section-subtitle">A multidisciplinary breakdown of our specialized tax, regulatory, and corporate
+            advisory programs.</p>
+        </div>
+
+        <div class="mega-services">
+
+          <!-- Category 1: Direct Taxation -->
+          <div class="services-row js-scroll-panel">
+            <div class="services-row__intro">
+              <span class="services-row__num font-serif">01</span>
+              <h3 class="services-row__category font-serif">Direct Taxation</h3>
+              <p class="services-row__desc">Securing assets and structuring entities to withstand statutory evaluations.
+              </p>
+            </div>
+            <div class="services-row__cards">
+              <div class="service-panel-card" data-service="income-tax">
+                <h4 class="service-panel-card__title font-serif">Income Tax Representation</h4>
+                <p class="service-panel-card__text">Audit representations, appeal coordination, and litigation briefs
+                  before Commissioners and the Appellate Tribunal (ITAT).</p>
+              </div>
+              <div class="service-panel-card" data-service="itr-filing">
+                <h4 class="service-panel-card__title font-serif">ITR Filings &amp; Compliance</h4>
+                <p class="service-panel-card__text">Zero-error income tax return computations, audits, and declarations
+                  for corporations and family offices.</p>
+              </div>
+              <div class="service-panel-card" data-service="tax-planning">
+                <h4 class="service-panel-card__title font-serif">Strategic Tax Planning</h4>
+                <p class="service-panel-card__text">Structuring assets, mergers and acquisitions tax reviews, and
+                  private compliance configurations.</p>
+              </div>
+              <div class="service-panel-card" data-service="audit-support">
+                <h4 class="service-panel-card__title font-serif">Statutory Audit Support</h4>
+                <p class="service-panel-card__text">Preparation and direction of company books for statutory corporate
+                  audits and government reporting.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 2: Indirect Taxation -->
+          <div class="services-row js-scroll-panel">
+            <div class="services-row__intro">
+              <span class="services-row__num font-serif">02</span>
+              <h3 class="services-row__category font-serif">Indirect Taxation</h3>
+              <p class="services-row__desc">Navigating complex GST transactions, input credit evaluations, and audit
+                requests.</p>
+            </div>
+            <div class="services-row__cards">
+              <div class="service-panel-card" data-service="gst">
+                <h4 class="service-panel-card__title font-serif">GST Law Counsel</h4>
+                <p class="service-panel-card__text">Expert legal interpretations of dynamic GST circulars, transaction
+                  planning, and appellate defenses.</p>
+              </div>
+              <div class="service-panel-card" data-service="gst-reg">
+                <h4 class="service-panel-card__title font-serif">GST Registrations</h4>
+                <p class="service-panel-card__text">State-wide registrations, principal place of business designations,
+                  and corporate registration compliance.</p>
+              </div>
+              <div class="service-panel-card" data-service="gst-return">
+                <h4 class="service-panel-card__title font-serif">GST Return Filings</h4>
+                <p class="service-panel-card__text">Filing monthly, quarterly, and annual GST returns, reconciling
+                  GSTR-2B accounts, and clearing input credits.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 3: Corporate Compliance -->
+          <div class="services-row js-scroll-panel">
+            <div class="services-row__intro">
+              <span class="services-row__num font-serif">03</span>
+              <h3 class="services-row__category font-serif">Corporate Law &amp; ROC</h3>
+              <p class="services-row__desc">Guarding corporate structures, registrations, and regulatory filings under
+                the MCA.</p>
+            </div>
+            <div class="services-row__cards">
+              <div class="service-panel-card" data-service="roc">
+                <h4 class="service-panel-card__title font-serif">ROC Secretarial Audits</h4>
+                <p class="service-panel-card__text">Maintaining company registries, drafting director resolutions, and
+                  executing ROC annual compliance filings.</p>
+              </div>
+              <div class="service-panel-card" data-service="company-reg">
+                <h4 class="service-panel-card__title font-serif">Private Limited Incorporation</h4>
+                <p class="service-panel-card__text">Forming Private Limited entities, LLPs, Joint Ventures, and drafting
+                  standard corporate bylaws.</p>
+              </div>
+              <div class="service-panel-card" data-service="msme">
+                <h4 class="service-panel-card__title font-serif">MSME &amp; Udyam Registration</h4>
+                <p class="service-panel-card__text">Securing enterprise registration parameters, filings, and credit
+                  recovery structures.</p>
+              </div>
+              <div class="service-panel-card" data-service="trademark">
+                <h4 class="service-panel-card__title font-serif">Trademarks &amp; Brand IP</h4>
+                <p class="service-panel-card__text">Comprehensive trademark registries audits, filing protections, and
+                  contesting registry objections.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 4: Advisory & Support -->
+          <div class="services-row js-scroll-panel">
+            <div class="services-row__intro">
+              <span class="services-row__num font-serif">04</span>
+              <h3 class="services-row__category font-serif">Advisory &amp; Bidding</h3>
+              <p class="services-row__desc">Fostering corporate scaling, tenders, and transactional accounting
+                structures.</p>
+            </div>
+            <div class="services-row__cards">
+              <div class="service-panel-card" data-service="advisory">
+                <h4 class="service-panel-card__title font-serif">Business Advisory &amp; FEMA</h4>
+                <p class="service-panel-card__text">Foreign investment routing, corporate financial restructuring
+                  models, and Joint Venture planning.</p>
+              </div>
+              <div class="service-panel-card" data-service="accounting">
+                <h4 class="service-panel-card__title font-serif">Corporate Bookkeeping</h4>
+                <p class="service-panel-card__text">High-end corporate ledger management, MIS reporting dashboards, and
+                  audit preparation structures.</p>
+              </div>
+              <div class="service-panel-card" data-service="tendering">
+                <h4 class="service-panel-card__title font-serif">E-Tendering &amp; GeM Support</h4>
+                <p class="service-panel-card__text">Structuring bids on government portals, drafting compliance
+                  profiles, and securing tenders.</p>
+              </div>
+              <div class="service-panel-card" data-service="dsc">
+                <h4 class="service-panel-card__title font-serif">Class 3 Digital Signatures</h4>
+                <p class="service-panel-card__text">Issuing and auditing secure Class 3 Digital Signatures (DSC) for
+                  secure filings and e-tenders.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 4: SECTOR SPECIALIZATION (INDUSTRIES) ==================== -->
+    <section class="sectors bg-beige" id="sectors">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">SECTOR SPECIALIZATIONS</span>
+          <h2 class="section-title font-serif">Tailored Frameworks for Industry Leaders</h2>
+          <p class="section-subtitle">Every sector operates under dedicated regulatory mandates. We bring
+            sector-specific legal guidance.</p>
+        </div>
+
+        <div class="sectors__grid">
+          <!-- Sector 1 -->
+          <div class="sectors__card">
+            <div class="sectors__card-num font-serif">01</div>
+            <h3 class="sectors__card-title font-serif">Real Estate &amp; Civil Infrastructure</h3>
+            <p class="sectors__card-desc">Providing counsel on GST classifications on Joint Development Agreements
+              (JDA), structuring land bank assets, managing RERA compliances, and optimizing Input Tax Credit (ITC) on
+              civil constructions.</p>
+          </div>
+          <!-- Sector 2 -->
+          <div class="sectors__card">
+            <div class="sectors__card-num font-serif">02</div>
+            <h3 class="sectors__card-title font-serif">Heavy Manufacturing &amp; Industrial Steel</h3>
+            <p class="sectors__card-desc">Auditing inventory valuations, mapping excise transitions, structuring
+              corporate tax exemptions on new plants, and representing customs cases for imported hardware.</p>
+          </div>
+          <!-- Sector 3 -->
+          <div class="sectors__card">
+            <div class="sectors__card-num font-serif">03</div>
+            <h3 class="sectors__card-title font-serif">IT Exports &amp; Tech Startups</h3>
+            <p class="sectors__card-desc">FDI inflows compliance mapping under FEMA regulations, transfer pricing
+              documentation audits, STP unit registrations, and GST refunds under Letter of Undertaking (LUT).</p>
+          </div>
+          <!-- Sector 4 -->
+          <div class="sectors__card">
+            <div class="sectors__card-num font-serif">04</div>
+            <h3 class="sectors__card-title font-serif">Family Offices &amp; Capital Trusts</h3>
+            <p class="sectors__card-desc">Inheritance tax restructuring, configuration of private trusts, capital gains
+              optimizations on equity transitions, and structuring estate values across generations.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 5: BUSINESS ADVISORY & SOLUTIONS ==================== -->
+    <section class="advisory" id="advisory">
+      <div class="container">
+        <div class="advisory__grid">
+
+          <div class="advisory__content-col">
+            <span class="section-eyebrow">STRATEGIC RESOLUTIONS</span>
+            <h2 class="section-title font-serif">Securing Transnational Expansions</h2>
+            <p class="advisory__text">
+              Jain Associates serves as the central advisory desk for corporations planning structural change. We
+              oversee Foreign Direct Investment (FDI) frameworks, coordinate due diligence reports for corporate
+              mergers, and outline governance systems for overseas entities.
+            </p>
+            <p class="advisory__text font-serif italic">
+              "When an organization scales, governance must scale with it. We design compliance pipelines that protect
+              capital configurations."
+            </p>
+            <div class="advisory__cta-block">
+              <a href="#contact" class="btn btn--primary">Access Solutions brief</a>
+            </div>
+          </div>
+
+          <div class="advisory__image-col">
+            <div class="advisory__decor-container">
+              <img src="images/chamber.png" alt="Industrial boardroom briefing room" class="advisory__img">
+              <div class="advisory__gold-overlay"></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 6: ENGAGEMENT WORK PROCESS ==================== -->
+    <section class="process bg-beige">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">METICULOUS METHODOLOGY</span>
+          <h2 class="section-title font-serif">Our Engagement Standards</h2>
+          <p class="section-subtitle">How we manage coordinate records and structure filings for client files.</p>
+        </div>
+
+        <div class="process__steps">
+          <!-- Step 1 -->
+          <div class="process__step">
+            <span class="process__step-num font-serif">I</span>
+            <h4 class="process__step-title font-serif">Audit &amp; Intake</h4>
+            <p class="process__step-desc">A thorough mapping of current corporate accounts and trial records to locate
+              immediate tax exposures or discrepancies.</p>
+          </div>
+          <!-- Step 2 -->
+          <div class="process__step">
+            <span class="process__step-num font-serif">II</span>
+            <h4 class="process__step-title font-serif">Strategic Mapping</h4>
+            <p class="process__step-desc">Designing an optimized regulatory profile, mapping out necessary resolutions,
+              and defining litigation strategies.</p>
+          </div>
+          <!-- Step 3 -->
+          <div class="process__step">
+            <span class="process__step-num font-serif">III</span>
+            <h4 class="process__step-title font-serif">Peer Review</h4>
+            <p class="process__step-desc">Before final submission, the filing coordinate undergoes a partner-level
+              evaluation to ensure zero errors.</p>
+          </div>
+          <!-- Step 4 -->
+          <div class="process__step">
+            <span class="process__step-num font-serif">IV</span>
+            <h4 class="process__step-title font-serif">Filing &amp; Representation</h4>
+            <p class="process__step-desc">Executing zero-error submissions with government bodies and directing hearings
+              in front of tribunals.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 7: TIMELINE & LEGACY TIMELINE ==================== -->
+    <section class="timeline">
+      <div class="container">
+        <div class="timeline__layout">
+
+          <div class="timeline__info-col">
+            <span class="section-eyebrow">OUR PATHWAY RECORD</span>
+            <h2 class="section-title font-serif">Decades of Active Fiduciary Protection</h2>
+            <p class="timeline__lead">
+              Our firm was established in 1999, guiding corporate councils through structural changes and taxation
+              updates over the years.
+            </p>
+            <div class="timeline__milestone-badge">
+              <span class="timeline__badge-val">27 YRS</span>
+              <span class="timeline__badge-label">Of Uninterrupted Chambers Practice</span>
+            </div>
+          </div>
+
+          <div class="timeline__history-col">
+            <div class="history-timeline">
+              <!-- Item 1 -->
+              <div class="history-timeline__item">
+                <span class="history-timeline__year font-serif">1999</span>
+                <h4 class="history-timeline__title font-serif">Establishment of the Chambers</h4>
+                <p class="history-timeline__text">K.C. Jain sets up specialized litigation chambers, representing
+                  regional business groups before Appellate tribunals.</p>
+              </div>
+              <!-- Item 2 -->
+              <div class="history-timeline__item">
+                <span class="history-timeline__year font-serif">2007</span>
+                <h4 class="history-timeline__title font-serif">Expansion to Corporate Advisory</h4>
+                <p class="history-timeline__text">Integrating team extensions to provide audits, MCA registries
+                  management, and tax planning reviews for builders and industrialists.</p>
+              </div>
+              <!-- Item 3 -->
+              <div class="history-timeline__item">
+                <span class="history-timeline__year font-serif">2017</span>
+                <h4 class="history-timeline__title font-serif">GST Restructuring Programs</h4>
+                <p class="history-timeline__text">Oversaw the indirect tax transformations of over 200 corporate
+                  accounts, establishing transactional structures under the new codes.</p>
+              </div>
+              <!-- Item 4 -->
+              <div class="history-timeline__item">
+                <span class="history-timeline__year font-serif">2026</span>
+                <h4 class="history-timeline__title font-serif">Global Advisory Reach</h4>
+                <p class="history-timeline__text">Consulting on FDI inflows, cross-border mergers, and IP branding for
+                  multinational companies.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 8: CASE STUDIES & CLIENT SUCCESS ==================== -->
+    <section class="case-studies bg-beige" id="case-studies">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">CASE RESOLUTIONS</span>
+          <h2 class="section-title font-serif">Client Success Records</h2>
+          <p class="section-subtitle">Real-world case summaries showing tax and corporate advisory resolutions.</p>
+        </div>
+
+        <div class="case-studies__grid">
+          <!-- Study 1 -->
+          <div class="case-card">
+            <div class="case-card__tag">DIRECT TAXATION</div>
+            <h3 class="case-card__title font-serif">Statutory Audit Resolution for Steel Group</h3>
+            <p class="case-card__desc">A tax audit assessment had flagged input differences of ₹2.4 Crores. We mapped
+              historical inventories, represented the client before the CIT (Appeals), and secured complete relief.</p>
+            <a href="#contact" class="case-card__link">Review Briefing &rarr;</a>
+          </div>
+          <!-- Study 2 -->
+          <div class="case-card">
+            <div class="case-card__tag">GST AUDITING</div>
+            <h3 class="case-card__title font-serif">Input Tax Credit Recovery for Infrastructure Group</h3>
+            <p class="case-card__desc">Following real-estate supply adjustments, we completed an ITC profile audit for
+              an infrastructure developer, securing an approved recovery of ₹1.8 Crores.</p>
+            <a href="#contact" class="case-card__link">Review Briefing &rarr;</a>
+          </div>
+          <!-- Study 3 -->
+          <div class="case-card">
+            <div class="case-card__tag">CORPORATE LAW</div>
+            <h3 class="case-card__title font-serif">Cross-Border Joint Venture Restructuring</h3>
+            <p class="case-card__desc">We structured the inbound Foreign Direct Investment (FDI) and drafted compliance
+              filings for a manufacturing JV partner, completing filings under FEMA codes.</p>
+            <a href="#contact" class="case-card__link">Review Briefing &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 9: ACHIEVEMENTS & STATISTICS ==================== -->
+    <section class="stats bg-charcoal text-white">
+      <div class="container">
+        <div class="stats__grid">
+          <!-- Stat 1 -->
+          <div class="stats__item">
+            <span class="stats__num font-serif text-gold" data-count="27">0</span><span
+              class="stats__suffix text-gold">+</span>
+            <span class="stats__label">Years of Active Fiduciary Service</span>
+          </div>
+          <!-- Stat 2 -->
+          <div class="stats__item">
+            <span class="stats__num font-serif text-gold" data-count="15000">0</span><span
+              class="stats__suffix text-gold">+</span>
+            <span class="stats__label">Returns Handled Annually</span>
+          </div>
+          <!-- Stat 3 -->
+          <div class="stats__item">
+            <span class="stats__num font-serif text-gold" data-count="5000">0</span><span
+              class="stats__suffix text-gold">+</span>
+            <span class="stats__label">Corporate Enterprises Served</span>
+          </div>
+          <!-- Stat 4 -->
+          <div class="stats__item">
+            <span class="stats__num font-serif text-gold" data-count="99">0</span><span
+              class="stats__suffix text-gold">.8%</span>
+            <span class="stats__label">Statutory Compliance Success Rate</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 10: TESTIMONIALS & GOOGLE REVIEWS ==================== -->
+    <section class="testimonials" id="testimonials">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">CLIENT VERIFICATIONS</span>
+          <h2 class="section-title font-serif">Fiduciary Client Assurances</h2>
+          <p class="section-subtitle">Read how our advocacy and audits support leading corporate names.</p>
+        </div>
+
+        <div class="testimonials__slider-wrapper">
+          <div class="testimonial-slider" id="testimonial-slider">
+            <!-- Slide 1 -->
+            <div class="testimonial-slide active">
+              <div class="testimonial-slide__quote font-serif">
+                "Jain Associates has guided our real estate corporation's GST structure and tax planning for over a
+                decade. K.C. Jain represents our appellate briefs with unique authority."
+              </div>
+              <div class="testimonial-slide__meta">
+                <span class="client-name font-serif">P. Singhal</span>
+                <span class="client-info">Managing Director, Singhal Housing Developers</span>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="testimonial-slide">
+              <div class="testimonial-slide__quote font-serif">
+                "Their statutory audit support and ROC governance configurations are flawless. The partners bring
+                absolute precision and speed to our compliance schedules."
+              </div>
+              <div class="testimonial-slide__meta">
+                <span class="client-name font-serif">H. R. Somani</span>
+                <span class="client-info">Chairman, Somani Industrial Forgings</span>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="testimonial-slide">
+              <div class="testimonial-slide__quote font-serif">
+                "For our family office and venture investments, confidentiality and precision are absolute requirements.
+                Jain Associates has delivered flawless tax planning and FEMA compliance advisories. They are our most
+                trusted advisors."
+              </div>
+              <div class="testimonial-slide__meta">
+                <span class="client-name font-serif">A. Singhania</span>
+                <span class="client-info">Principal Trustee, Singhania Family Holdings</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slider Buttons -->
+          <div class="testimonial-controls">
+            <button class="testimonial-control-btn prev" id="slider-prev" aria-label="Previous testimonial">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M15 19L8 12L15 5M8 12H20" stroke-linecap="round" />
+              </svg>
+            </button>
+            <div class="testimonial-dots" id="slider-dots">
+              <span class="testimonial-dot active" data-slide="0"></span>
+              <span class="testimonial-dot" data-slide="1"></span>
+              <span class="testimonial-dot" data-slide="2"></span>
+            </div>
+            <button class="testimonial-control-btn next" id="slider-next" aria-label="Next testimonial">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M9 5L16 12L9 19M16 12H4" stroke-linecap="round" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Google Stamp -->
+        <div class="google-trust">
+          <div class="google-trust__stars">★★★★★</div>
+          <span class="google-trust__text">Average Google Rating of <strong>4.9 / 5</strong> Based on 320+ Verified
+            Client Reviews</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 11: INTERACTIVE TAX PLANNING TOOL ==================== -->
+    <section class="tax-planner bg-beige" id="tax-planner">
+      <div class="container tax-planner__container">
+
+        <div class="tax-planner__info">
+          <span class="section-eyebrow">INTERACTIVE PLANNING</span>
+          <h2 class="section-title font-serif">Estimate Corporate Tax &amp; GST Allocations</h2>
+          <p class="tax-planner__lead">
+            Compute baseline liabilities. For detailed structural strategies and optimization schemes, connect with our
+            partners.
+          </p>
+          <div class="tax-planner__disclaimer font-serif">
+            <span class="disclaimer-badge">Fiduciary Disclaimer</span>
+            <p>Calculations represent baseline rates. Complete corporate structuring must account for depreciation
+              deductions, tax credits, and exemptions.</p>
+          </div>
+        </div>
+
+        <div class="tax-planner__panel">
+          <div class="folder-header">
+            <button class="folder-tab active" data-calc="gst">GST CALCULATOR</button>
+            <button class="folder-tab" data-calc="corp">CORPORATE INCOME TAX</button>
+          </div>
+
+          <div class="folder-body">
+            <!-- GST Form -->
+            <div class="calc-section" id="calc-gst-section">
+              <h3 class="calc-section__title font-serif">Indirect Tax Calculator</h3>
+
+              <div class="input-group">
+                <label for="input-revenue">Projected Annual Revenue (INR)</label>
+                <input type="number" id="input-revenue" value="25000000" min="0">
+              </div>
+
+              <div class="input-grid">
+                <div class="input-group">
+                  <label for="input-gst-rate">GST Slab Rate</label>
+                  <select id="input-gst-rate">
+                    <option value="0.18" selected>18% (Standard Corporate Services)</option>
+                    <option value="0.28">28% (Luxury / Sin Slabs)</option>
+                    <option value="0.12">12% (Standard Manufactured Goods)</option>
+                    <option value="0.05">5% (Essential Slabs)</option>
+                  </select>
+                </div>
+                <div class="input-group">
+                  <label for="input-itc">Input Tax Credit (ITC) (INR)</label>
+                  <input type="number" id="input-itc" value="1200000" min="0">
+                </div>
+              </div>
+
+              <button class="btn btn--primary btn--full" id="btn-calc-gst">Calculate Net Liability</button>
+
+              <div class="calc-results">
+                <div class="result-row">
+                  <span>Gross GST Liability:</span>
+                  <strong id="val-gross-gst">₹4,500,000</strong>
+                </div>
+                <div class="result-row">
+                  <span>Estimated ITC Adjustments:</span>
+                  <strong id="val-itc" class="text-muted">- ₹1,200,000</strong>
+                </div>
+                <div class="result-row result-row--final">
+                  <span>Net GST Payable:</span>
+                  <strong id="val-net-gst" class="text-gold">₹3,300,000</strong>
+                </div>
+              </div>
+            </div>
+
+            <!-- Corporate Tax Form -->
+            <div class="calc-section hidden" id="calc-corp-section">
+              <h3 class="calc-section__title font-serif">Direct Tax Calculator</h3>
+
+              <div class="input-group">
+                <label for="input-profit">Corporate Net Profit Before Tax (INR)</label>
+                <input type="number" id="input-profit" value="15000000" min="0">
+              </div>
+
+              <div class="input-grid">
+                <div class="input-group">
+                  <label for="input-corp-type">Company Category</label>
+                  <select id="input-corp-type">
+                    <option value="0.25" selected>Domestic Enterprise (Turnover &lt; 400Cr) - 25%</option>
+                    <option value="0.30">Domestic Enterprise (Turnover &gt; 400Cr) - 30%</option>
+                    <option value="0.15">Manufacturing Startup (Sec 115BAA) - 15%</option>
+                    <option value="0.40">Foreign Corporation - 40%</option>
+                  </select>
+                </div>
+                <div class="input-group">
+                  <label for="input-surcharge">Cess Surcharge Allocation</label>
+                  <input type="text" id="input-surcharge" value="4% Education Cess" readonly>
+                </div>
+              </div>
+
+              <button class="btn btn--primary btn--full" id="btn-calc-corp">Calculate Net Tax Liability</button>
+
+              <div class="calc-results">
+                <div class="result-row">
+                  <span>Base Income Tax:</span>
+                  <strong id="val-base-tax">₹3,750,000</strong>
+                </div>
+                <div class="result-row">
+                  <span>Health &amp; Education Cess (4%):</span>
+                  <strong id="val-cess-tax">₹150,000</strong>
+                </div>
+                <div class="result-row result-row--final">
+                  <span>Total Tax Payable:</span>
+                  <strong id="val-total-corp" class="text-gold">₹3,900,000</strong>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 12: LATEST TAX UPDATES & INSIGHTS ==================== -->
+    <section class="insights" id="insights">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">REGULATORY BRIEFINGS</span>
+          <h2 class="section-title font-serif">Boardroom Insights &amp; Updates</h2>
+          <p class="section-subtitle">Keep your organizational teams aligned with direct commentary on regulatory
+            shifts.</p>
+        </div>
+
+        <div class="insights__grid">
+          <!-- Update 1 -->
+          <article class="insight-card" id="tax-updates">
+            <span class="insight-card__date font-serif">June 15, 2026</span>
+            <h3 class="insight-card__title font-serif">Key Amendments to GST ITC Reconciliations</h3>
+            <p class="insight-card__text">Analyzing GSTR-2B compliance shifts and the strict timelines enacted for
+              claiming matching credits.</p>
+            <a href="#contact" class="insight-card__link">Read Full Brief &rarr;</a>
+          </article>
+          <!-- Update 2 -->
+          <article class="insight-card">
+            <span class="insight-card__date font-serif">June 08, 2026</span>
+            <h3 class="insight-card__title font-serif">MCA Amendments on Corporate Audits</h3>
+            <p class="insight-card__text">Overview of updated requirements concerning auditor reports, audit trials, and
+              secretarial documentation files.</p>
+            <a href="#contact" class="insight-card__link">Read Full Brief &rarr;</a>
+          </article>
+          <!-- Update 3 -->
+          <article class="insight-card">
+            <span class="insight-card__date font-serif">May 29, 2026</span>
+            <h3 class="insight-card__title font-serif">Structuring Inbound Tech FDI under FEMA</h3>
+            <p class="insight-card__text">Guidelines for foreign equity distributions, valuation audits, and reporting
+              protocols on the RBI portal.</p>
+            <a href="#contact" class="insight-card__link">Read Full Brief &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 13: KNOWLEDGE CENTRE & FAQ ==================== -->
+    <section class="knowledge bg-beige" id="knowledge-centre">
+      <div class="container">
+        <div class="knowledge__grid">
+
+          <div class="knowledge__info">
+            <span class="section-eyebrow">KNOWLEDGE CENTRE</span>
+            <h2 class="section-title font-serif">Clarifying Complex Compliance Queries</h2>
+            <p class="knowledge__text">
+              We compile clear legal coordinates to help your executive teams understand essential ROC compliance
+              timelines and appellate strategies.
+            </p>
+            <a href="#contact" class="btn btn--outline">Speak to an advisor</a>
+          </div>
+
+          <div class="knowledge__faq">
+            <div class="faq-list">
+              <!-- Item 1 -->
+              <div class="faq-item">
+                <button class="faq-trigger font-serif" aria-expanded="false">
+                  <span>What are the standard ROC compliance timelines for newly incorporated LLPs?</span>
+                  <span class="faq-icon"></span>
+                </button>
+                <div class="faq-content">
+                  <p>LLPs must file their initial Agreement within 30 days of registration. Annual filings (Form 8 for
+                    accounts validation, and Form 11 for annual declarations) must occur within 30 days and 60 days of
+                    the close of the financial year respectively.</p>
+                </div>
+              </div>
+              <!-- Item 2 -->
+              <div class="faq-item">
+                <button class="faq-trigger font-serif" aria-expanded="false">
+                  <span>How does the firm coordinate search and seizure representations under the Income Tax Act?</span>
+                  <span class="faq-icon"></span>
+                </button>
+                <div class="faq-content">
+                  <p>Our senior partner personally leads response coordinates, reviewing notices, compiling historical
+                    transaction files, and appearing before the CIT (Appeals) and tribunal commissions to secure your
+                    assets.</p>
+                </div>
+              </div>
+              <!-- Item 3 -->
+              <div class="faq-item">
+                <button class="faq-trigger font-serif" aria-expanded="false">
+                  <span>Does the firm handle Trademark oppositions and intellectual property disputes?</span>
+                  <span class="faq-icon"></span>
+                </button>
+                <div class="faq-content">
+                  <p>Yes. We conduct brand registry audits, file trademark protection responses, and draft legal briefs
+                    to represent client interests before registry hearings.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 14: GALLERY ==================== -->
+    <section class="gallery" id="gallery">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">CHAMBERS GALLERY</span>
+          <h2 class="section-title font-serif">Chambers &amp; Conferences</h2>
+          <p class="section-subtitle">Visual overview of our Jaipur corporate advisory headquarters.</p>
+        </div>
+
+        <div class="gallery__grid">
+          <div class="gallery__item">
+            <img src="images/chamber.png" alt="Boardroom briefing area" class="gallery__img">
+            <div class="gallery__caption font-serif">Executive Boardroom</div>
+          </div>
+          <div class="gallery__item">
+            <img src="images/hero_background.png" alt="Advocate Chambers detailing" class="gallery__img">
+            <div class="gallery__caption font-serif">Client Consultation Chamber</div>
+          </div>
+          <div class="gallery__item">
+            <img src="images/founder.png" alt="Founding Partner library" class="gallery__img">
+            <div class="gallery__caption font-serif">Fiduciary Library Archive</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 15: SECURE COUNSEL INITIATION (CONTACT) ==================== -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="contact__grid">
+
+          <!-- Office Coordinates -->
+          <div class="contact__info-col">
+            <span class="section-eyebrow">OFFICE COORDINATES</span>
+            <h2 class="section-title font-serif">Chamber Address</h2>
+            <p class="contact__desc">
+              Arrange an in-person briefing or document review at our Jaipur headquarters.
+            </p>
+
+            <div class="contact-details font-serif">
+              <div class="contact-detail">
+                <span class="detail-label">OFFICE HEADQUARTERS</span>
+                <span class="detail-value">
+                  Jain Associates Chambers,<br>
+                  401-404, Corporate Heights,<br>
+                  M.I. Road, Jaipur, RJ 302001
+                </span>
+              </div>
+              <div class="contact-detail">
+                <span class="detail-label">DIRECT PHONE COORDINATES</span>
+                <a href="tel:+911412345678" class="detail-value">+91 141 234 5678</a>
+                <a href="tel:+919829012345" class="detail-value">+91 98290 12345</a>
+              </div>
+              <div class="contact-detail">
+                <span class="detail-label">SECURE CORRESPONDENCE</span>
+                <a href="mailto:counsel@jainassociates.in" class="detail-value">counsel@jainassociates.in</a>
+              </div>
+            </div>
+
+            <!-- Luxury Interactive Styled Map Placeholder -->
+            <div class="map-container">
+              <div class="map-overlay">
+                <svg class="map-crest" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M50 20C35 20 25 30 25 45C25 65 50 85 50 85C50 85 75 65 75 45C75 30 65 20 50 20Z"
+                    stroke="var(--gold)" stroke-width="2" />
+                  <circle cx="50" cy="45" r="8" fill="var(--gold)" />
+                </svg>
+                <span class="map-label font-serif">JAIN ASSOCIATES CHAMBERS</span>
+                <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer"
+                  class="btn btn--outline btn--small">Open Navigation Map</a>
+              </div>
+              <div class="map-canvas"></div>
+            </div>
+          </div>
+
+          <!-- Secure Enquiry Form -->
+          <div class="contact__form-col">
+            <h3 class="form-title font-serif">Secure Counsel Initiation</h3>
+            <p class="form-desc text-muted">Submit corporate credentials. An advisor will contact you within 2 working
+              hours.</p>
+
+            <form id="enquiry-form" class="enquiry-form">
+              <div class="form-group">
+                <label for="client-name">Representative Corporate Name *</label>
+                <input type="text" id="client-name" required placeholder="e.g. Director R.K. Singhania">
+              </div>
+
+              <div class="form-row form-row--double">
+                <div class="form-group">
+                  <label for="client-email">Secure Corporate Email *</label>
+                  <input type="email" id="client-email" required placeholder="e.g. singhania@landmark.com">
+                </div>
+                <div class="form-group">
+                  <label for="client-phone">Direct Contact Number *</label>
+                  <input type="tel" id="client-phone" required placeholder="e.g. +91 98290 12345">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="client-service">Required Advisory Area</label>
+                <select id="client-service">
+                  <option value="Direct Tax &amp; Appellate representation">Direct Tax &amp; Appellate Litigation
+                  </option>
+                  <option value="Indirect Tax (GST) &amp; Auditing">Indirect Tax (GST) &amp; Auditing</option>
+                  <option value="Corporate Compliance &amp; secretarial audits">Corporate Compliance &amp; Secretarial
+                    Audits</option>
+                  <option value="FDI, FEMA &amp; Business advisory">FDI, FEMA &amp; Business Advisory</option>
+                  <option value="IPR &amp; Brand Trademarking">IPR &amp; Brand Trademarking</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="client-message">Brief Description of counsel required</label>
+                <textarea id="client-message" rows="4"
+                  placeholder="Outline tax audits, litigation files, or restructuring coordinates..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn--primary btn--full">Submit Secure Request</button>
+
+              <div id="form-feedback" class="form-feedback hidden"></div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer bg-charcoal text-white">
+    <div class="container footer__container">
+
+      <div class="footer__brand-col">
+        <a href="#" class="footer__logo">
+          <span class="logo__text text-white">JAIN ASSOCIATES</span>
+          <span class="logo__sub">ADVOCATES &amp; ADVISORS</span>
+        </a>
+        <p class="footer__about text-light">A leading Advocate, Chartered Accountancy, Tax Litigation, and Corporate
+          Advisory chambers. Preserving and structuring business wealth since 1999.</p>
+        <span class="footer__estd font-serif">ESTD. 1999 • ALL RIGHTS RETAINED.</span>
+      </div>
+
+      <div class="footer__links-col">
+        <h4 class="footer__title font-serif">Practice Areas</h4>
+        <ul class="footer__links">
+          <li><a href="#services">Direct Tax Litigation</a></li>
+          <li><a href="#services">GST Audit &amp; Filings</a></li>
+          <li><a href="#services">Corporate Law &amp; ROC</a></li>
+          <li><a href="#services">Business Advisory &amp; FDI</a></li>
+          <li><a href="#services">Trademarks &amp; Brand Protection</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__links-col">
+        <h4 class="footer__title font-serif">The Chambers</h4>
+        <ul class="footer__links">
+          <li><a href="#about">Founder's Message</a></li>
+          <li><a href="#about">Firm Legacy &amp; Timeline</a></li>
+          <li><a href="#sectors">Sectors Serviced</a></li>
+          <li><a href="#advisory">Solutions</a></li>
+          <li><a href="#tax-planner">Tax Planning Tools</a></li>
+        </ul>
+      </div>
+
+      <!-- Regulatory Updates Newsletter -->
+      <div class="footer__news-col">
+        <h4 class="footer__title font-serif">Boardroom Briefings</h4>
+        <p class="news-desc text-light">Subscribe to receive monthly briefings on corporate tax adjustments and ROC
+          timelines.</p>
+
+        <form id="newsletter-form" class="newsletter-form">
+          <input type="email" id="newsletter-email" placeholder="Enter board email address" required
+            aria-label="Newsletter email address">
+          <button type="submit" class="newsletter-submit" aria-label="Subscribe">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke-linecap="round" />
+            </svg>
+          </button>
+        </form>
+        <div id="newsletter-feedback" class="newsletter-feedback text-gold hidden"></div>
+      </div>
+
+    </div>
+
+    <!-- Legal Subfooter -->
+    <div class="footer__bottom">
+      <div class="container footer__bottom-container">
+        <div class="footer__legal-links text-light">
+          <a href="#">Privacy Protocol</a>
+          <span>•</span>
+          <a href="#">Terms of Counsel</a>
+          <span>•</span>
+          <a href="#">Fiduciary Disclaimer</a>
+        </div>
+        <p class="footer__copy text-light">&copy; 2026 Jain Associates. Legal representation and compliance auditing.
+          Web experience designed for corporate leaders.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="main.js"></script>
+</body>
+
+</html>
